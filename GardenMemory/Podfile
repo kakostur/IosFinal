@@ -1,0 +1,10 @@
+platform :ios, '13.0'
+
+target 'YourAppName' do
+  use_frameworks!
+
+  # Firebase pods
+  pod 'Firebase/Auth'
+  pod 'Firebase/Core'
+  
+end

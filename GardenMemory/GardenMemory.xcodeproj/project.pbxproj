@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		273409E22EF1F846003A7523 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 273409E12EF1F846003A7523 /* Lottie */; };
+		276E72772EF092B800D0A24C /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 276E72762EF092B800D0A24C /* FirebaseAuth */; };
+		276E72792EF092B800D0A24C /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 276E72782EF092B800D0A24C /* FirebaseCore */; };
+		276E727B2EF092B800D0A24C /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 276E727A2EF092B800D0A24C /* FirebaseFirestore */; };
+		276E727D2EF092B800D0A24C /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 276E727C2EF092B800D0A24C /* FirebaseMessaging */; };
+		276E727F2EF092B800D0A24C /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 276E727E2EF092B800D0A24C /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2EF4A0E22EE9A32C00D29092 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2EF4A0C02EE9A32800D29092 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2EF4A0C72EE9A32800D29092;
+			remoteInfo = GardenMemory;
+		};
+		2EF4A0EC2EE9A32C00D29092 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2EF4A0C02EE9A32800D29092 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2EF4A0C72EE9A32800D29092;
+			remoteInfo = GardenMemory;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2EF4A0C82EE9A32800D29092 /* GardenMemory.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GardenMemory.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2EF4A0E12EE9A32C00D29092 /* GardenMemoryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GardenMemoryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2EF4A0EB2EE9A32C00D29092 /* GardenMemoryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GardenMemoryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2EF4A0F32EE9A32C00D29092 /* Exceptions for "GardenMemory" folder in "GardenMemory" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AddMemoryViewController.swift,
+				GalleryViewController.swift,
+				Info.plist,
+				MapViewController.swift,
+			);
+			target = 2EF4A0C72EE9A32800D29092 /* GardenMemory */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2EF4A0CA2EE9A32800D29092 /* GardenMemory */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2EF4A0F32EE9A32C00D29092 /* Exceptions for "GardenMemory" folder in "GardenMemory" target */,
+			);
+			path = GardenMemory;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2EF4A0C52EE9A32800D29092 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				276E727D2EF092B800D0A24C /* FirebaseMessaging in Frameworks */,
+				276E72792EF092B800D0A24C /* FirebaseCore in Frameworks */,
+				276E72772EF092B800D0A24C /* FirebaseAuth in Frameworks */,
+				276E727F2EF092B800D0A24C /* FirebaseStorage in Frameworks */,
+				276E727B2EF092B800D0A24C /* FirebaseFirestore in Frameworks */,
+				273409E22EF1F846003A7523 /* Lottie in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2EF4A0DE2EE9A32C00D29092 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2EF4A0E82EE9A32C00D29092 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2EF4A0BF2EE9A32800D29092 = {
+			isa = PBXGroup;
+			children = (
+				2EF4A0CA2EE9A32800D29092 /* GardenMemory */,
+				2EF4A0C92EE9A32800D29092 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2EF4A0C92EE9A32800D29092 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2EF4A0C82EE9A32800D29092 /* GardenMemory.app */,
+				2EF4A0E12EE9A32C00D29092 /* GardenMemoryTests.xctest */,
+				2EF4A0EB2EE9A32C00D29092 /* GardenMemoryUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2EF4A0C72EE9A32800D29092 /* GardenMemory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2EF4A0F42EE9A32C00D29092 /* Build configuration list for PBXNativeTarget "GardenMemory" */;
+			buildPhases = (
+				2EF4A0C42EE9A32800D29092 /* Sources */,
+				2EF4A0C52EE9A32800D29092 /* Frameworks */,
+				2EF4A0C62EE9A32800D29092 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2EF4A0CA2EE9A32800D29092 /* GardenMemory */,
+			);
+			name = GardenMemory;
+			packageProductDependencies = (
+				276E72762EF092B800D0A24C /* FirebaseAuth */,
+				276E72782EF092B800D0A24C /* FirebaseCore */,
+				276E727A2EF092B800D0A24C /* FirebaseFirestore */,
+				276E727C2EF092B800D0A24C /* FirebaseMessaging */,
+				276E727E2EF092B800D0A24C /* FirebaseStorage */,
+				273409E12EF1F846003A7523 /* Lottie */,
+			);
+			productName = GardenMemory;
+			productReference = 2EF4A0C82EE9A32800D29092 /* GardenMemory.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2EF4A0E02EE9A32C00D29092 /* GardenMemoryTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2EF4A0F92EE9A32C00D29092 /* Build configuration list for PBXNativeTarget "GardenMemoryTests" */;
+			buildPhases = (
+				2EF4A0DD2EE9A32C00D29092 /* Sources */,
+				2EF4A0DE2EE9A32C00D29092 /* Frameworks */,
+				2EF4A0DF2EE9A32C00D29092 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2EF4A0E32EE9A32C00D29092 /* PBXTargetDependency */,
+			);
+			name = GardenMemoryTests;
+			packageProductDependencies = (
+			);
+			productName = GardenMemoryTests;
+			productReference = 2EF4A0E12EE9A32C00D29092 /* GardenMemoryTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2EF4A0EA2EE9A32C00D29092 /* GardenMemoryUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2EF4A0FC2EE9A32C00D29092 /* Build configuration list for PBXNativeTarget "GardenMemoryUITests" */;
+			buildPhases = (
+				2EF4A0E72EE9A32C00D29092 /* Sources */,
+				2EF4A0E82EE9A32C00D29092 /* Frameworks */,
+				2EF4A0E92EE9A32C00D29092 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2EF4A0ED2EE9A32C00D29092 /* PBXTargetDependency */,
+			);
+			name = GardenMemoryUITests;
+			packageProductDependencies = (
+			);
+			productName = GardenMemoryUITests;
+			productReference = 2EF4A0EB2EE9A32C00D29092 /* GardenMemoryUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2EF4A0C02EE9A32800D29092 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					2EF4A0C72EE9A32800D29092 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					2EF4A0E02EE9A32C00D29092 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 2EF4A0C72EE9A32800D29092;
+					};
+					2EF4A0EA2EE9A32C00D29092 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 2EF4A0C72EE9A32800D29092;
+					};
+				};
+			};
+			buildConfigurationList = 2EF4A0C32EE9A32800D29092 /* Build configuration list for PBXProject "GardenMemory" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2EF4A0BF2EE9A32800D29092;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				276E72752EF092B800D0A24C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				273409E02EF1F846003A7523 /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2EF4A0C92EE9A32800D29092 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2EF4A0C72EE9A32800D29092 /* GardenMemory */,
+				2EF4A0E02EE9A32C00D29092 /* GardenMemoryTests */,
+				2EF4A0EA2EE9A32C00D29092 /* GardenMemoryUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2EF4A0C62EE9A32800D29092 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2EF4A0DF2EE9A32C00D29092 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2EF4A0E92EE9A32C00D29092 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2EF4A0C42EE9A32800D29092 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2EF4A0DD2EE9A32C00D29092 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2EF4A0E72EE9A32C00D29092 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2EF4A0E32EE9A32C00D29092 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2EF4A0C72EE9A32800D29092 /* GardenMemory */;
+			targetProxy = 2EF4A0E22EE9A32C00D29092 /* PBXContainerItemProxy */;
+		};
+		2EF4A0ED2EE9A32C00D29092 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2EF4A0C72EE9A32800D29092 /* GardenMemory */;
+			targetProxy = 2EF4A0EC2EE9A32C00D29092 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2EF4A0F52EE9A32C00D29092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GardenMemory/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Leila.GardenMemory;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2EF4A0F62EE9A32C00D29092 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GardenMemory/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Leila.GardenMemory;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2EF4A0F72EE9A32C00D29092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2EF4A0F82EE9A32C00D29092 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2EF4A0FA2EE9A32C00D29092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Leila.GardenMemoryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GardenMemory.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GardenMemory";
+			};
+			name = Debug;
+		};
+		2EF4A0FB2EE9A32C00D29092 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Leila.GardenMemoryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GardenMemory.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GardenMemory";
+			};
+			name = Release;
+		};
+		2EF4A0FD2EE9A32C00D29092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Leila.GardenMemoryUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GardenMemory;
+			};
+			name = Debug;
+		};
+		2EF4A0FE2EE9A32C00D29092 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Leila.GardenMemoryUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GardenMemory;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2EF4A0C32EE9A32800D29092 /* Build configuration list for PBXProject "GardenMemory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EF4A0F72EE9A32C00D29092 /* Debug */,
+				2EF4A0F82EE9A32C00D29092 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2EF4A0F42EE9A32C00D29092 /* Build configuration list for PBXNativeTarget "GardenMemory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EF4A0F52EE9A32C00D29092 /* Debug */,
+				2EF4A0F62EE9A32C00D29092 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2EF4A0F92EE9A32C00D29092 /* Build configuration list for PBXNativeTarget "GardenMemoryTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EF4A0FA2EE9A32C00D29092 /* Debug */,
+				2EF4A0FB2EE9A32C00D29092 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2EF4A0FC2EE9A32C00D29092 /* Build configuration list for PBXNativeTarget "GardenMemoryUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EF4A0FD2EE9A32C00D29092 /* Debug */,
+				2EF4A0FE2EE9A32C00D29092 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		273409E02EF1F846003A7523 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.5.2;
+			};
+		};
+		276E72752EF092B800D0A24C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		273409E12EF1F846003A7523 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 273409E02EF1F846003A7523 /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+		276E72762EF092B800D0A24C /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 276E72752EF092B800D0A24C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		276E72782EF092B800D0A24C /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 276E72752EF092B800D0A24C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		276E727A2EF092B800D0A24C /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 276E72752EF092B800D0A24C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		276E727C2EF092B800D0A24C /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 276E72752EF092B800D0A24C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		276E727E2EF092B800D0A24C /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 276E72752EF092B800D0A24C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2EF4A0C02EE9A32800D29092 /* Project object */;
+}
